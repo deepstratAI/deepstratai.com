@@ -71,3 +71,8 @@ Warmly,
     <i class="fab fa-youtube"></i> Explore Our YouTube Channel
   </a>
 </div>
+
+<div style="text-align: center; margin-top: 40px;">
+  <p>More about the author</p>
+  <a href="/author-profile/" class="btn btn--info btn--large"><i class="fas fa-user-circle"></i> View Author Profile</a>
+</div>
