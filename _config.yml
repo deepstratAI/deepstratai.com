@@ -16,18 +16,17 @@ minimal_mistakes_skin    : "default" # "default","dark", "aqua", "contrast", "ai
 
 # Site Settings
 locale                   : "en-US"
-rtl                      : # true, false (default) # turns direction of the page into right to left for RTL languages
+rtl                      : # true, false (default)
 title                    : "DeepStratAI"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-# favicon                  : "/assets/images/favicon.ico"
-name                     : "A Vector for every NEMO"
-description              : "Because we've seen the little fish get lost in the tide too many times. We exist to give the underdog a fighting chance, to prove that with the right tools, anyone can chart their own course to financial well-being. It’s not just about wealth; it’s about the quiet confidence of knowing where you're going."
+name                     : "DeepStratAI"
+description              : "Open-source financial education and AI-powered analytical tools for the everyday Indian retail investor. Built around the Guide to Indian Financial Thinking (G.I.F.T.) curriculum."
 url                      : "https://www.deepstratai.com"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : deepstratAI/deepstratai.com  # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
-teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : assets/images/Favicon-removebg-preview.png #path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+baseurl                  : ""
+repository               : deepstratAI/deepstratai.com
+teaser                   :
+logo                     : assets/images/Favicon-removebg-preview.png
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
 breadcrumbs              : # true, false (default)
 words_per_minute         : 200
@@ -83,7 +82,7 @@ google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
 # SEO Related
-google_site_verification :
+google_site_verification : 
 bing_site_verification   :
 naver_site_verification  :
 yandex_site_verification :
@@ -98,18 +97,24 @@ baidu_site_verification  :
 
 # Social Sharing
 twitter:
-  username               :
+  username               : deepstratAI 
 facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : # Open Graph/Twitter default site image
+og_image                 : "/assets/images/hero-banner.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : "Organization"
+  name                   : "DeepStratAI"
+  links:
+    - "https://www.youtube.com/@DeepStratAI"
+    - "https://blog.deepstratai.com"
+    - "https://github.com/deepstratAI"
+    - "https://twitter.com/deepstratAI"
+    - "https://www.linkedin.com/company/deepstratai/"
+
 
 # Analytics
 analytics:
@@ -122,13 +127,13 @@ analytics:
 # Site Author
 author:
   name             : ""
-  avatar           : "assets/images/Author Bio.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "...focused on building intuitive tools and providing clear education for the everyday investor... an open source initiative. Coordinates: nemo@deepstratai.com"
+  avatar           : "assets/images/Author Bio.jpg"
+  bio              : "Building open-source tools and jargon-free financial education for the everyday Indian investor. Contact: nemo@deepstratai.com"
   location         : "India"
   email            :
   links:
-    - label: "Youtube"
-      icon: "fas fa-fw fa-envelope-square"
+    - label: "YouTube"
+      icon: "fab fa-fw fa-youtube"
       url: "https://www.youtube.com/@DeepStratAI"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
@@ -140,6 +145,9 @@ author:
 # Site Footer
 footer:
   links:
+    - label: "YouTube"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/@DeepStratAI"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://twitter.com/deepstratAI"
@@ -181,6 +189,7 @@ exclude:
   - tmp
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
+  - agentinstruction/
 keep_files:
   - .git
   - .svn

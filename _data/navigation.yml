@@ -4,21 +4,25 @@ main:
     url: /
   - title: "About"
     url: /about/
-  - title: "Blogs and Research"
-    url: https://blog.deepstratai.com
-    target: "_blank"
   - title: "Products"
     url: /our-products/
-  - title: "Youtube Channel"
+  - title: "Blog"
+    url: https://blog.deepstratai.com
+    target: "_blank"
+  - title: "YouTube"
     url: https://www.youtube.com/@DeepStratAI
     target: "_blank"
 
 products_nav:
-  - title: "Our Products"
+  - title: "DeepStratAI"
     children:
-      - title: "Overview"
+      - title: "Start Here"
+        url: /quick-start-guide/
+      - title: "Products Overview"
         url: /our-products/
-      - title: "Nemo's Tutor"
+      - title: "Nemo's Tutor (G.I.F.T.)"
         url: /nemos-tutor/
       - title: "Nemo's Vector"
         url: /nemos-vector/
+      - title: "Author Profile"
+        url: /author-profile/

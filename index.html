@@ -1,37 +1,221 @@
 ---
 layout: splash
-title: "DeepStratAI"
+title: "DeepStratAI - Guide to Indian Financial Thinking (G.I.F.T.)"
 header:
   overlay_image: /assets/images/hero-banner.jpg
-  overlay_title: "The Compass for Everyday Retail Investors"
-  overlay_filter: 0.5
-  caption: "Nemo in the Sea"
+  overlay_title: "Structured Financial Thinking for Indian Retail Investors"
+  overlay_filter: 0.55
+  caption: "Open-Source Education & Tools"
   actions:
     - label: "<i class='fas fa-play'></i> Watch Introduction"
       url: "#intro-video"
-    - label: "Read Our Mission"
-      url: "/about/"
+    - label: "Start Here"
+      url: "/quick-start-guide/"
       btn_class: "btn--outline"
 ---
 
-<div id="intro-video" class="notice--info" style="margin-top: 2em; padding: 2em; border-radius: 8px;">
-  <h2 class="text-center">Welcome to DeepStratAI</h2>
-  <p class="text-center" style="margin-bottom: 2em;"><em>We exist to give the underdog a fighting chance. Watch our introductory video to understand our philosophy and roadmap.</em></p>
-  
-  <div class="video-wrapper">
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/kIdztQdXKuI" title="Welcome to DeepStratAI | The Retail Investor's Compass in the Indian Financial Market" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<style>
+  .ds-home {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1.5rem 0 2.5rem;
+  }
+  .ds-home__lead {
+    max-width: 780px;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #334155;
+  }
+  .ds-pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+  }
+  .ds-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 3px solid #0ea5e9;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .ds-card__kicker {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0284c7;
+    margin-bottom: 0.4rem;
+  }
+  .ds-card__title {
+    margin: 0 0 0.6rem !important;
+    font-size: 1.2rem;
+    color: #0f172a;
+    border: none !important;
+    padding: 0 !important;
+  }
+  .ds-card__text {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #475569;
+    margin-bottom: 1.1rem;
+  }
+  .ds-card__link {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #0284c7;
+    text-decoration: none;
+  }
+  .ds-card__link:hover {
+    text-decoration: underline;
+  }
+  .ds-video-section {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+  }
+  .ds-section-head {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 1.5rem;
+  }
+  .ds-section-head__kicker {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0284c7;
+    margin-bottom: 0.35rem;
+  }
+  .ds-section-head h2 {
+    margin: 0 0 0.5rem !important;
+    color: #0f172a;
+    border: none !important;
+  }
+  .ds-section-head p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #475569;
+  }
+  .ds-video-frame {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .ds-video-frame iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ds-cta {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: 12px;
+    padding: 2.25rem 2rem;
+    text-align: center;
+  }
+  .ds-cta h2 {
+    color: #ffffff;
+    margin: 0 0 0.6rem !important;
+    border: none !important;
+  }
+  .ds-cta p {
+    color: #cbd5e1;
+    max-width: 620px;
+    margin: 0 auto 1.5rem;
+    font-size: 0.96rem;
+  }
+  .ds-cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+</style>
+
+<div class="ds-home">
+
+  <p class="ds-home__lead">
+    <strong>DeepStratAI</strong> is an open-source initiative built to replace borrowed stock tips and financial jargon with clear, first-principles reasoning. We pair an applied Indian financial curriculum with practical spreadsheets and AI-powered tools.
+  </p>
+
+  <!-- 3-Pillar Overview Cards -->
+  <div class="ds-pillars" aria-label="Core DeepStratAI Offerings">
+    <article class="ds-card">
+      <div>
+        <div class="ds-card__kicker">Curriculum &amp; Book Series</div>
+        <h3 class="ds-card__title">G.I.F.T. (Nemo&rsquo;s Tutor)</h3>
+        <p class="ds-card__text">
+          <em>Guide to Indian Financial Thinking</em>: a structured curriculum covering market microstructure, quantitative reasoning, Time Value of Money, and a 7-Point X-Ray across 34 Indian investment instruments.
+        </p>
+      </div>
+      <a href="/nemos-tutor/" class="ds-card__link">Explore the Curriculum &rarr;</a>
+    </article>
+
+    <article class="ds-card">
+      <div>
+        <div class="ds-card__kicker">Open-Source Tools</div>
+        <h3 class="ds-card__title">Nemo&rsquo;s Vector</h3>
+        <p class="ds-card__text">
+          Practical Excel workbenches and upcoming AI-assisted analytical tools designed to keep an educated human in the loop when evaluating Indian market instruments.
+        </p>
+      </div>
+      <a href="/nemos-vector/" class="ds-card__link">See Tools &amp; Roadmap &rarr;</a>
+    </article>
+
+    <article class="ds-card">
+      <div>
+        <div class="ds-card__kicker">Writing &amp; Walkthroughs</div>
+        <h3 class="ds-card__title">Substack &amp; YouTube</h3>
+        <p class="ds-card__text">
+          Long-form essays, NISM foundation breakdowns, and chapter-by-chapter video lectures built to strip away market noise and focus on mechanics.
+        </p>
+      </div>
+      <a href="https://blog.deepstratai.com" target="_blank" rel="noopener noreferrer" class="ds-card__link">Read on Substack &rarr;</a>
+    </article>
   </div>
-</div>
 
-<div class="text-center" style="margin: 2em auto; max-width: 1000px; font-size: 1em; line-height: 1.6; padding: 0 1em;">
-  <p>DeepStratAI provides AI-powered tools and jargon-free education to give the everyday retail investor a fighting chance. We are building a compass for the market ecosystem—replacing noise with informed confidence, and prioritizing discipline over speculation.</p>
-</div>
+  <!-- Intro Video Section -->
+  <section id="intro-video" class="ds-video-section" aria-label="Introduction Video">
+    <div class="ds-section-head">
+      <span class="ds-section-head__kicker">Start Here</span>
+      <h2>Welcome to DeepStratAI</h2>
+      <p>A short overview of why this project exists, what it covers, and what it deliberately avoids.</p>
+    </div>
+    <div class="ds-video-frame">
+      <iframe src="https://www.youtube.com/embed/kIdztQdXKuI" title="Welcome to DeepStratAI | Introduction" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </section>
 
-<div class="text-center" style="margin-top: 2em; margin-bottom: 2em;">
-  <h3>Ready to stop swimming blindly?</h3>
-  <p>Read our full open letter to understand our genesis, or jump straight into our educational video library.</p>
-  <a href="/about/" class="btn btn--large btn--success">Read The Full Story</a>
-  <a href="https://www.youtube.com/@DeepStratAI" target="_blank" rel="noopener noreferrer" class="btn btn--large btn--danger" style="margin-left: 10px;">
-    <i class="fab fa-youtube"></i> Explore Video Education
-  </a>
+  <!-- Closing CTA -->
+  <section class="ds-cta" aria-label="Next Steps">
+    <h2>Trust the Data. Question the Inference.</h2>
+    <p>
+      Read the story behind DeepStratAI, inspect the founder&rsquo;s background, or jump straight into our free video playlists.
+    </p>
+    <div class="ds-cta__actions">
+      <a href="/about/" class="btn btn--info btn--large">Read About DeepStratAI</a>
+      <a href="/author-profile/" class="btn btn--primary btn--large">Meet the Founder</a>
+      <a href="https://www.youtube.com/@DeepStratAI" target="_blank" rel="noopener noreferrer" class="btn btn--danger btn--large">
+        <i class="fab fa-youtube" aria-hidden="true"></i> YouTube Channel
+      </a>
+    </div>
+  </section>
+
 </div>
