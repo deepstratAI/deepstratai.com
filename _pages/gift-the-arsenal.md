@@ -151,4 +151,24 @@ sidebar:
     </div>
   </article>
 
+  <!-- Live Workbook Card: Chapters 10 & 11 -->
+  <article id="ch-10" class="ds-module-card">
+    <div class="ds-module-card__top">
+      <span class="ds-module-card__kicker">Chapters 10 &amp; 11 &middot; Time Value of Money</span>
+      <span class="ds-badge-live">Available Now</span>
+    </div>
+    <h3>Time Value of Money Workbench (Excel)</h3>
+    <p>
+      Companion spreadsheet for Chapter 10 (First Principles) and Chapter 11 (Practical Application). Built to practise compounding, discounting, and comparing rupee cashflows across time in Microsoft Excel, Google Sheets, or LibreOffice Calc.
+    </p>
+    <div class="ds-module-card__actions">
+      <a href="/assets/courses/gift-102/workbenches/GIFT-Ch10-11-TimeValueofMoney-Workbench.xlsx" class="btn btn--success btn--large" download>
+        <i class="fas fa-file-excel" aria-hidden="true"></i> Download Excel Workbench (.xlsx)
+      </a>
+      <a href="https://youtube.com/playlist?list=PLNzG_l8oWAMw&si=eNdmHO44AEtmorCj" target="_blank" rel="noopener noreferrer" class="btn btn--info btn--large">
+        <i class="fas fa-play" aria-hidden="true"></i> Watch Walkthrough
+      </a>
+    </div>
+  </article>
+
 </div>
