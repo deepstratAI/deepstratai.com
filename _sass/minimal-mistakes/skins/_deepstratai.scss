@@ -9,18 +9,6 @@ $deepstratai-gold:   #C5A059;
 $deepstratai-orange: #EE6B18;
 $deepstratai-white:  #F8FAFC;
 
-/* Expose CSS Custom Properties */
-:root {
-  --ds-navy: #{$deepstratai-navy};
-  --ds-marine: #{$deepstratai-marine};
-  --ds-gold: #{$deepstratai-gold};
-  --ds-orange: #{$deepstratai-orange};
-  --ds-white: #{$deepstratai-white};
-  --ds-font-heading: "Libre Baskerville", Georgia, Times, serif;
-  --ds-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --ds-font-mono: "JetBrains Mono", Monaco, Consolas, monospace;
-}
-
 /* Minimal Mistakes Theme Overrides */
 $background-color: $deepstratai-white !default;
 $text-color: $deepstratai-navy !default;
@@ -43,6 +31,59 @@ $monospace: "JetBrains Mono", Monaco, Consolas, monospace !default;
 $global-font-family: $sans-serif !default;
 $header-font-family: $serif !default;
 
+/* Semantic Design Tokens (Light Mode Default) */
+:root {
+  /* Locked Brand Primitives */
+  --ds-navy: #{$deepstratai-navy};
+  --ds-marine: #{$deepstratai-marine};
+  --ds-gold: #{$deepstratai-gold};
+  --ds-orange: #{$deepstratai-orange};
+  --ds-white: #{$deepstratai-white};
+
+  /* Typography */
+  --ds-font-heading: "Libre Baskerville", Georgia, Times, serif;
+  --ds-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ds-font-mono: "JetBrains Mono", Monaco, Consolas, monospace;
+
+  /* Semantic Light Theme (Default) */
+  --ds-bg-page: #F8FAFC;
+  --ds-bg-surface: #FFFFFF;
+  --ds-bg-subtle: #F1F5F9;
+  --ds-bg-hero: #0B192C;
+  --ds-text-main: #0B192C;
+  --ds-text-body: #334155;
+  --ds-text-muted: #475569;
+  --ds-text-on-dark: #F8FAFC;
+  --ds-text-on-dark-muted: #CBD5E1;
+  --ds-border: #E2E8F0;
+  --ds-link: #1B4F82;
+  --ds-link-hover: #EE6B18;
+  --ds-shadow: 0 4px 14px rgba(11, 25, 44, 0.06);
+  --ds-badge-bg: rgba(197, 160, 89, 0.14);
+  --ds-badge-text: #8A6A28;
+  --ds-warn-bg: rgba(238, 107, 24, 0.08);
+}
+
+/* Semantic Dark Theme (Abyssal Ocean Bridge) */
+html[data-theme="dark"] {
+  --ds-bg-page: #0B192C;
+  --ds-bg-surface: #12243B;
+  --ds-bg-subtle: #172E4A;
+  --ds-bg-hero: #07111F;
+  --ds-text-main: #F8FAFC;
+  --ds-text-body: #E2E8F0;
+  --ds-text-muted: #94A3B8;
+  --ds-text-on-dark: #F8FAFC;
+  --ds-text-on-dark-muted: #CBD5E1;
+  --ds-border: #233D5E;
+  --ds-link: #C5A059;
+  --ds-link-hover: #EE6B18;
+  --ds-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  --ds-badge-bg: rgba(197, 160, 89, 0.18);
+  --ds-badge-text: #E5C88B;
+  --ds-warn-bg: rgba(238, 107, 24, 0.14);
+}
+
 /* Clean Accent Card & Footer Styling */
 .page__footer {
   color: $deepstratai-white;
@@ -56,4 +97,107 @@ $header-font-family: $serif !default;
 
 .feature__item {
   border-top: 3px solid $deepstratai-gold;
+}
+
+/* Core Minimal Mistakes Dark Mode Surface Overrides */
+html[data-theme="dark"] {
+  body {
+    background-color: var(--ds-bg-page);
+    color: var(--ds-text-body);
+  }
+
+  .masthead,
+  .masthead--sticky .greedy-nav,
+  .greedy-nav {
+    background-color: var(--ds-bg-hero);
+    border-bottom-color: var(--ds-border);
+  }
+
+  .greedy-nav a,
+  .site-title {
+    color: var(--ds-text-main);
+  }
+
+  .greedy-nav a:hover,
+  .masthead__menu-item a:hover {
+    color: var(--ds-gold);
+  }
+
+  .greedy-nav .hidden-links {
+    background: var(--ds-bg-surface);
+    border-color: var(--ds-border);
+  }
+
+  h1, h2, h3, h4, h5, h6,
+  .page__title,
+  .archive__item-title a {
+    color: var(--ds-text-main);
+  }
+
+  a {
+    color: var(--ds-link);
+    &:hover {
+      color: var(--ds-link-hover);
+    }
+  }
+
+  .sidebar,
+  .author__name,
+  .author__bio,
+  .nav__list .nav__items a {
+    color: var(--ds-text-body);
+  }
+
+  .page__content p,
+  .page__content li,
+  .page__content dl {
+    color: var(--ds-text-body);
+  }
+
+  table, th, td {
+    border-color: var(--ds-border);
+  }
+
+  thead {
+    background-color: var(--ds-bg-subtle);
+    color: var(--ds-text-main);
+  }
+
+  code, pre {
+    background-color: var(--ds-bg-subtle);
+    color: var(--ds-text-main);
+  }
+
+  .tile {
+    background: var(--ds-bg-surface);
+    border-color: var(--ds-border);
+  }
+
+  .page__footer {
+    background-color: var(--ds-bg-hero);
+    border-top: 1px solid var(--ds-border);
+  }
+}
+
+/* Masthead Theme Toggle Button */
+.ds-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  margin-left: 0.5rem;
+  padding: 0;
+  border: 1px solid var(--ds-border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ds-text-main);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    border-color: var(--ds-gold);
+    color: var(--ds-orange);
+  }
 }
