@@ -4,6 +4,11 @@
   <a href="https://www.deepstratai.com">Website</a> •
   <a href="https://blog.deepstratai.com">Blog</a> •
   <a href="https://www.youtube.com/@DeepStratAI">YouTube</a>
+  <p>
+  <a href="https://github.com/deepstratAI/deepstratai.com/actions/workflows/ci.yml">
+    <img src="https://github.com/deepstratAI/deepstratai.com/actions/workflows/ci.yml/badge.svg" alt="Jekyll CI">
+  </a>
+</p>
 </div>
 
 ---
