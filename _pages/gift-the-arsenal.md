@@ -11,8 +11,8 @@ sidebar:
 <style>
   .ds-course { max-width: 960px; }
   .ds-hero {
-    background: #0f172a;
-    color: #f8fafc;
+    background: var(--ds-navy, #0B192C);
+    color: var(--ds-white, #F8FAFC);
     border-radius: 12px;
     padding: 2.15rem 2rem;
     margin-bottom: 1.75rem;
@@ -23,13 +23,14 @@ sidebar:
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #38bdf8;
-    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: var(--ds-gold, #C5A059);
+    border: 1px solid rgba(197, 160, 89, 0.45);
     border-radius: 999px;
     padding: 0.25rem 0.75rem;
     margin-bottom: 0.9rem;
   }
   .ds-hero h2 {
+    font-family: var(--ds-font-heading, "Libre Baskerville", Georgia, serif);
     color: #ffffff;
     margin: 0 0 0.65rem !important;
     border: none !important;
@@ -44,9 +45,9 @@ sidebar:
   }
   .ds-hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .ds-notice {
-    background: #f8fafc;
+    background: var(--ds-white, #F8FAFC);
     border: 1px solid #e2e8f0;
-    border-left: 4px solid #0284c7;
+    border-left: 4px solid var(--ds-marine, #1B4F82);
     border-radius: 0 8px 8px 0;
     padding: 1.15rem 1.4rem;
     margin-bottom: 2rem;
@@ -57,10 +58,10 @@ sidebar:
   .ds-module-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
-    border-top: 4px solid #10b981;
+    border-top: 4px solid var(--ds-gold, #C5A059);
     border-radius: 10px;
     padding: 1.6rem;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    box-shadow: 0 4px 14px rgba(11, 25, 44, 0.05);
     margin-bottom: 1.5rem;
   }
   .ds-module-card__top {
@@ -75,20 +76,21 @@ sidebar:
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #059669;
+    color: var(--ds-marine, #1B4F82);
   }
   .ds-badge-live {
     font-size: 0.7rem;
     font-weight: 700;
     padding: 0.2rem 0.6rem;
     border-radius: 999px;
-    background: #ecfdf5;
-    color: #047857;
+    background: rgba(238, 107, 24, 0.12);
+    color: var(--ds-orange, #EE6B18);
   }
   .ds-module-card h3 {
     margin: 0 0 0.55rem !important;
+    font-family: var(--ds-font-heading, "Libre Baskerville", Georgia, serif);
     font-size: 1.25rem;
-    color: #0f172a;
+    color: var(--ds-navy, #0B192C);
     border: none !important;
   }
   .ds-module-card p {

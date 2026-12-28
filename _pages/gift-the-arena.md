@@ -11,8 +11,8 @@ sidebar:
 <style>
   .ds-course { max-width: 960px; }
   .ds-hero {
-    background: #0f172a;
-    color: #f8fafc;
+    background: var(--ds-navy, #0B192C);
+    color: var(--ds-white, #F8FAFC);
     border-radius: 12px;
     padding: 2.15rem 2rem;
     margin-bottom: 1.75rem;
@@ -23,13 +23,14 @@ sidebar:
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #38bdf8;
-    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: var(--ds-gold, #C5A059);
+    border: 1px solid rgba(197, 160, 89, 0.45);
     border-radius: 999px;
     padding: 0.25rem 0.75rem;
     margin-bottom: 0.9rem;
   }
   .ds-hero h2 {
+    font-family: var(--ds-font-heading, "Libre Baskerville", Georgia, serif);
     color: #ffffff;
     margin: 0 0 0.65rem !important;
     border: none !important;
@@ -44,9 +45,9 @@ sidebar:
   }
   .ds-hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .ds-notice {
-    background: #f8fafc;
+    background: var(--ds-white, #F8FAFC);
     border: 1px solid #e2e8f0;
-    border-left: 4px solid #0284c7;
+    border-left: 4px solid var(--ds-marine, #1B4F82);
     border-radius: 0 8px 8px 0;
     padding: 1.25rem 1.5rem;
     font-size: 0.93rem;

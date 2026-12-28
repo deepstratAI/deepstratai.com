@@ -19,8 +19,8 @@ search: false
 
 /* Sticky Masthead Background Override */
 .masthead--sticky .greedy-nav {
-  background: #fff;
-  border-bottom: 1px solid #ddd;
+  background: $deepstratai-white;
+  border-bottom: 1px solid $border-color;
 }
 
 /* -- Strat's Custom Tiles -- */
@@ -39,7 +39,9 @@ search: false
   flex: 1; /* Allows each tile to grow and take up equal space */
   min-width: 250px; /* Prevents tiles from getting too squished before wrapping */
   padding: 1.5em;
-  border: 1px solid #ddd;
+  background: #ffffff;
+  border: 1px solid $border-color;
+  border-top: 3px solid $deepstratai-gold;
   border-radius: 8px; /* Softens the corners */
   text-align: center;
   display: flex;
@@ -65,7 +67,7 @@ search: false
 .tile-subheader {
   font-size: 0.9em;
   font-style: italic;
-  color: #777;
+  color: $muted-text-color;
   margin-top: -0.25em;
 }
 
